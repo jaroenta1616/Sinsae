@@ -1,0 +1,2 @@
+# ซินแส AI
+Personal entertainment project. Enable GitHub Pages from main / root. Deploy worker/worker.js to personal Cloudflare Worker. Configure secrets OPENAI_API_KEY and ELEVENLABS_API_KEY, variable VOICE_ID, and RATE_LIMITER binding (5 requests per 60 seconds per IP). Set API in app.js to deployed Worker URL. Add assets/eyes-open.png and assets/eyes-closed.png. Until then emoji placeholders appear and AI is disabled. Set provider spending limits before public launch; per-IP limits and origin checks do not prevent all abuse. Never commit API keys.
